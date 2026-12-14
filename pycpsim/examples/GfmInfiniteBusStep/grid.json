@@ -1,0 +1,71 @@
+{
+  "Basic": {
+    "Fs": 50000,
+    "Fbase": 50
+  },
+  "Advance": {},
+  "Bus": [
+    {
+      "BusNo": 1,
+      "BusType": 1,
+      "Voltage": 1,
+      "Theta": 0,
+      "PLi": 0,
+      "QLi": 0
+    },
+    {
+      "BusNo": 2,
+      "BusType": 3,
+      "Voltage": 1,
+      "Theta": 0,
+      "PLi": 0,
+      "QLi": 0
+    }
+  ],
+  "NetworkLine": [
+    {
+      "FromBus": 1,
+      "ToBus": 2,
+      "R": 0.06,
+      "wL": 0.3,
+      "wC": 0,
+      "G": 0,
+      "TurnsRatio": 1
+    },
+    {
+      "FromBus": 2,
+      "ToBus": 2,
+      "wC": 0.02,
+      "G": 0,
+      "TurnsRatio": 1
+    }
+  ],
+  "Device": [
+    {
+      "BusNo": 1,
+      "Type": 90,
+      "Para": {}
+    },
+    {
+      "BusNo": 2,
+      "Type": 21,
+      "Para": {
+        "wLf": 0.05,
+        "Rf": 0.01,
+        "wCf": 0.02,
+        "wLc": 0.01,
+        "Rc": 0.002,
+        "Xov": 0.0,
+        "Dw": 0.05,
+        "Dv": 0.05,
+        "w0": 314.1592653589793,
+        "f_droop": 5,
+        "f_v_dq": 300,
+        "f_i_dq": 600,
+        "f_qdroop": 10
+      },
+      "P": 0.5,
+      "Q": 0.15
+    }
+  ]
+}

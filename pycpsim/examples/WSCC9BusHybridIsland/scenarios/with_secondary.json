@@ -1,0 +1,32 @@
+{
+  "device_command_schedule": [
+    {
+      "bus": 5,
+      "type": 33,
+      "t_s": 20.0,
+      "p_ref": -0.4
+    }
+  ],
+  "information": {
+    "control": {
+      "station_secondary": {
+        "enabled": true,
+        "control_mode": "pi",
+        "p_droop_gain": 0.3,
+        "p_integral_gain": 2.0,
+        "integral_start_s": 0.5,
+        "frequency_deadband_hz": 0.0,
+        "q_droop_gain": 0.0,
+        "q_integral_gain": 0.0,
+        "v_ref_gain": 0.0,
+        "p_integral_limits": [
+          0.0,
+          0.05
+        ]
+      }
+    },
+    "protection": {
+      "saturation_enabled": true
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "device_command_schedule": [
+    {
+      "bus": 5,
+      "type": 33,
+      "t_s": 20.0,
+      "p_ref": -0.4
+    }
+  ],
+  "information": {
+    "control": {
+      "station_secondary": {
+        "enabled": false
+      }
+    }
+  }
+}

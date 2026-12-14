@@ -1,0 +1,10 @@
+{
+  "device_command_schedule": [
+    {
+      "bus": 2,
+      "type": 21,
+      "t_s": 2.0,
+      "p_ref": 0.55
+    }
+  ]
+}

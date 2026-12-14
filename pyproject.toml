@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pycpsim"
+dynamic = ["version"]
+description = "Layered cyber-physical power system (CPPS) and EMT co-simulation in Python."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "BSD-3-Clause" }
+authors = [
+  { name = "Qiliang Jiang" },
+]
+keywords = ["power systems", "EMT", "cyber-physical systems", "co-simulation", "inverter-based resources"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: BSD License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = [
+  "matplotlib>=3.8",
+  "numpy>=2.0",
+  "pandas>=2.0",
+  "scipy>=1.11",
+]
+
+[project.urls]
+Source = "https://github.com/nanashiJQL/PyCPSim"
+Issues = "https://github.com/nanashiJQL/PyCPSim/issues"
+
+[project.scripts]
+pycpsim = "pycpsim.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "pycpsim.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pycpsim*"]
+
+[tool.setuptools.package-data]
+"pycpsim" = ["examples/**/*"]

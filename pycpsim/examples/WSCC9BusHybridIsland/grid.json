@@ -1,0 +1,249 @@
+{
+  "Basic": {
+    "Fs": 10000.0,
+    "Fbase": 60
+  },
+  "Advance": {},
+  "Bus": [
+    {
+      "BusNo": 1,
+      "BusType": 1,
+      "Voltage": 1.04,
+      "Theta": 0,
+      "PLi": 0,
+      "QLi": 0
+    },
+    {
+      "BusNo": 2,
+      "BusType": 2,
+      "Voltage": 1.025,
+      "Theta": 0,
+      "PLi": 0,
+      "QLi": 0,
+      "Qmin": -99,
+      "Qmax": 99
+    },
+    {
+      "BusNo": 3,
+      "BusType": 2,
+      "Voltage": 1.025,
+      "Theta": 0,
+      "PLi": 0,
+      "QLi": 0,
+      "Qmin": -99,
+      "Qmax": 99
+    },
+    {
+      "BusNo": 4,
+      "BusType": 3,
+      "Voltage": 1,
+      "Theta": 0,
+      "PLi": 0,
+      "QLi": 0
+    },
+    {
+      "BusNo": 5,
+      "BusType": 3,
+      "Voltage": 1,
+      "Theta": 0,
+      "PLi": 1.25,
+      "QLi": 0.5
+    },
+    {
+      "BusNo": 6,
+      "BusType": 3,
+      "Voltage": 1,
+      "Theta": 0,
+      "PLi": 0.9,
+      "QLi": 0.3
+    },
+    {
+      "BusNo": 7,
+      "BusType": 3,
+      "Voltage": 1,
+      "Theta": 0,
+      "PLi": 0,
+      "QLi": 0
+    },
+    {
+      "BusNo": 8,
+      "BusType": 3,
+      "Voltage": 1,
+      "Theta": 0,
+      "PLi": 1,
+      "QLi": 0.35
+    },
+    {
+      "BusNo": 9,
+      "BusType": 3,
+      "Voltage": 1,
+      "Theta": 0,
+      "PLi": 0,
+      "QLi": 0
+    }
+  ],
+  "NetworkLine": [
+    {
+      "FromBus": 9,
+      "ToBus": 8,
+      "R": 0.0119,
+      "wL": 0.1008,
+      "wC": 0.209,
+      "G": 0,
+      "TurnsRatio": 1
+    },
+    {
+      "FromBus": 7,
+      "ToBus": 8,
+      "R": 0.0085,
+      "wL": 0.072,
+      "wC": 0.149,
+      "G": 0,
+      "TurnsRatio": 1
+    },
+    {
+      "FromBus": 9,
+      "ToBus": 6,
+      "R": 0.039,
+      "wL": 0.17,
+      "wC": 0.358,
+      "G": 0,
+      "TurnsRatio": 1
+    },
+    {
+      "FromBus": 7,
+      "ToBus": 5,
+      "R": 0.032,
+      "wL": 0.161,
+      "wC": 0.306,
+      "G": 0,
+      "TurnsRatio": 1
+    },
+    {
+      "FromBus": 5,
+      "ToBus": 4,
+      "R": 0.01,
+      "wL": 0.085,
+      "wC": 0.176,
+      "G": 0,
+      "TurnsRatio": 1
+    },
+    {
+      "FromBus": 6,
+      "ToBus": 4,
+      "R": 0.017,
+      "wL": 0.092,
+      "wC": 0.158,
+      "G": 0,
+      "TurnsRatio": 1
+    },
+    {
+      "FromBus": 2,
+      "ToBus": 7,
+      "R": 0,
+      "wL": 0.0625,
+      "wC": 0,
+      "G": 0,
+      "TurnsRatio": 1
+    },
+    {
+      "FromBus": 3,
+      "ToBus": 9,
+      "R": 0,
+      "wL": 0.0586,
+      "wC": 0,
+      "G": 0,
+      "TurnsRatio": 1
+    },
+    {
+      "FromBus": 1,
+      "ToBus": 4,
+      "R": 0,
+      "wL": 0.0576,
+      "wC": 0,
+      "G": 0,
+      "TurnsRatio": 1
+    }
+  ],
+  "Device": [
+    {
+      "BusNo": 1,
+      "Type": 1,
+      "Para": {
+        "X": 0.006666666666666666,
+        "R": 0.0,
+        "Xd": 0.19999999999999998,
+        "Xd1": 0.03333333333333333,
+        "Xd2": 0.027777777777777776,
+        "Td1": 8.0,
+        "Td2": 0.03,
+        "Xq": 0.18888888888888888,
+        "Xq1": 0.061111111111111116,
+        "Xq2": 0.027777777777777776,
+        "Tq1": 0.4,
+        "Tq2": 0.05,
+        "H": 58.5,
+        "D": 0.0,
+        "TR": 0.02,
+        "KA": 20.0,
+        "TA": 0.02,
+        "VRmax": 5.2,
+        "VRmin": -4.16,
+        "KE": 1.0,
+        "TE": 0.83,
+        "E1": 0.0,
+        "SE1": 0.0,
+        "E2": 1.0,
+        "SE2": 1.0,
+        "KF": 0.0754,
+        "TF": 1.246,
+        "KP": 1.0,
+        "KI": 20.0,
+        "KD": 0.0,
+        "TD": 0.01,
+        "Rgov": 0.05,
+        "T1gov": 0.49,
+        "T2gov": 2.1,
+        "T3gov": 7.0,
+        "Dtgov": 0.0
+      }
+    },
+    {
+      "BusNo": 2,
+      "Type": 21,
+      "Para": {
+        "wLf": 0.05,
+        "Rf": 0.01,
+        "wCf": 0.02,
+        "wLc": 0.01,
+        "Rc": 0.002,
+        "Xov": 0.0,
+        "Dw": 0.05,
+        "f_droop": 5,
+        "f_v_dq": 300,
+        "f_i_dq": 600,
+        "Dv": 0.05,
+        "f_qdroop": 10
+      },
+      "P": 1.1
+    },
+    {
+      "BusNo": 3,
+      "Type": 11,
+      "Para": {
+        "wLf": 0.05,
+        "R": 0.001,
+        "f_pll": 5,
+        "f_tau_pll": 300,
+        "f_i_dq": 500
+      },
+      "P": 0.85
+    },
+    {
+      "BusNo": 5,
+      "Type": 33,
+      "Para": {},
+      "P": -0.25
+    }
+  ]
+}

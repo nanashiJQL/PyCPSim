@@ -1,0 +1,72 @@
+{
+  "topology": {
+    "dispatch_nodes": [
+      {
+        "id": "dispatch.1",
+        "bus_no": 1
+      }
+    ],
+    "station_nodes": [
+      {
+        "id": "station.bus.1",
+        "bus_no": 1,
+        "dispatch_id": "dispatch.1"
+      },
+      {
+        "id": "station.bus.2",
+        "bus_no": 2,
+        "dispatch_id": "dispatch.1"
+      },
+      {
+        "id": "station.bus.3",
+        "bus_no": 3,
+        "dispatch_id": "dispatch.1"
+      },
+      {
+        "id": "station.bus.5",
+        "bus_no": 5,
+        "dispatch_id": "dispatch.1"
+      }
+    ],
+    "device_station_assignment": {
+      "device.bus.1.type1": "station.bus.1",
+      "device.bus.2.type21": "station.bus.2",
+      "device.bus.3.type11": "station.bus.3",
+      "device.bus.5.type33": "station.bus.5"
+    }
+  },
+  "network": {
+    "dispatch": {
+      "latency_ms": [
+        20.0,
+        60.0
+      ],
+      "command_send_hz": 5
+    },
+    "station": {
+      "latency_ms": [
+        10.0,
+        30.0
+      ],
+      "command_send_hz": 10,
+      "report_hz": 10
+    },
+    "device": {
+      "latency_ms": [
+        2.0,
+        10.0
+      ],
+      "command_send_hz": 50,
+      "report_hz": 50
+    }
+  },
+  "control": {
+    "station_secondary": {
+      "enabled": false,
+      "controlled_types": [
+        21,
+        1
+      ]
+    }
+  }
+}
